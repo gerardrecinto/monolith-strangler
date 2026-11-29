@@ -45,6 +45,5 @@ tests/       migration steps and gate cases
 - One slice, one table, in-memory SQLite. No real broker: the relay calls a function. A real one would add retries, ordering per key and a dead-letter queue.
 - Dual writes are avoided on purpose: only one side takes writes at a time. Reverse sync (new to monolith for reads of monolith-owned data) is only the one consumer shown.
 - The gate is pattern based. It misses wrong logic, bad algorithms and anything that needs data flow analysis. It is a first filter before human review, not a replacement.
-- Not a claim of experience migrating a production monolith.
 
 MIT license.
