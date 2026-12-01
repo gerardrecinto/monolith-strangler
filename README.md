@@ -1,5 +1,7 @@
 # monolith-strangler-lab
 
+**Live site:** [https://gerardrecinto.github.io/monolith-strangler/](https://gerardrecinto.github.io/monolith-strangler/)
+
 A small, runnable model of moving one slice out of a monolith: a facade that decides who answers, a shadow mode that compares old and new before cutover, an outbox that keeps both databases in step, and a review gate for the kinds of mistakes AI-assisted code tends to contain.
 
 It is for engineers planning a monolith migration who want to see the safety steps in code. Everything is Python standard library, in memory, with made-up parts data. It models the pattern; it is not a framework and has not moved a real system.
